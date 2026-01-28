@@ -1,1 +1,10 @@
+<<<<<<< HEAD
 Coche base
+=======
+Motor V6
+Aire acondicionado
+Sistema GPS integrado
+Pantalla táctil
+Ajustes finales v1.2
+>>>>>>> release/1.2
+Fix crítico de frenos
